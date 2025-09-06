@@ -1,0 +1,11 @@
+{
+  "/api/v1/users": "/users",
+  "/api/v1/restaurants": "/restaurants",
+  "/api/v1/orders": "/orders",
+  "/api/v1/payments": "/payments",
+  "/api/v1/tracking": "/tracking",
+  
+  "/api/v1/auth/login": "/users",
+  "/api/v1/auth/register": "/users",
+  "/api/v1/restaurants/:id/menu": "/restaurants/:id/menu"
+}

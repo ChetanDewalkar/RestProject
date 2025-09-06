@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Chetu",
+      "email": "chetu@example.com",
+      "password": "Pass@123"
+    },
+    {
+      "id": 2,
+      "name": "Amit",
+      "email": "amit@example.com",
+      "password": "Test@123"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Domino's Pizza",
+      "cuisine": "Italian",
+      "rating": 4.5,
+      "menu": [
+        { "id": 101, "name": "Veg Pizza", "price": 250, "available": true },
+        { "id": 102, "name": "Cheese Burst Pizza", "price": 350, "available": false }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Biryani House",
+      "cuisine": "Indian",
+      "rating": 4.2,
+      "menu": [
+        { "id": 201, "name": "Chicken Biryani", "price": 300, "available": true },
+        { "id": 202, "name": "Paneer Biryani", "price": 280, "available": true }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "restaurantId": 2,
+      "items": [
+        { "id": 201, "name": "Chicken Biryani", "qty": 2 }
+      ],
+      "status": "pending"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "amount": 600,
+      "method": "UPI",
+      "status": "success"
+    }
+  ],
+  "tracking": [
+    {
+      "orderId": 1,
+      "status": "Out for Delivery",
+      "deliveryPerson": "Raj",
+      "location": "Main Square"
+    }
+  ]
+}

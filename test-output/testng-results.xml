@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-06T08:36:38 IST" name="Default suite" finished-at="2025-09-06T08:36:55 IST" duration-ms="16779">
+    <groups>
+    </groups>
+    <test started-at="2025-09-06T08:36:38 IST" name="Default test" finished-at="2025-09-06T08:36:55 IST" duration-ms="16779">
+      <class name="api.test.UserTests">
+        <test-method is-config="true" signature="setData()[pri:0, instance:api.test.UserTests@4c178a76]" started-at="2025-09-06T08:36:39 IST" name="setData" finished-at="2025-09-06T08:36:39 IST" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setData -->
+        <test-method signature="testPostUser()[pri:1, instance:api.test.UserTests@4c178a76]" started-at="2025-09-06T08:36:39 IST" name="testPostUser" finished-at="2025-09-06T08:36:47 IST" duration-ms="7998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUserByName()[pri:2, instance:api.test.UserTests@4c178a76]" started-at="2025-09-06T08:36:47 IST" name="testGetUserByName" finished-at="2025-09-06T08:36:49 IST" duration-ms="2138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserByName -->
+        <test-method signature="testUpdateUserByNmae()[pri:3, instance:api.test.UserTests@4c178a76]" started-at="2025-09-06T08:36:49 IST" name="testUpdateUserByNmae" finished-at="2025-09-06T08:36:53 IST" duration-ms="3831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserByNmae -->
+        <test-method signature="testDeleteUserByName()[pri:4, instance:api.test.UserTests@4c178a76]" started-at="2025-09-06T08:36:53 IST" name="testDeleteUserByName" finished-at="2025-09-06T08:36:55 IST" duration-ms="2119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserByName -->
+      </class> <!-- api.test.UserTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
